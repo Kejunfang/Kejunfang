@@ -10,7 +10,7 @@ trained in PyTorch and TensorFlow.
 
 | Project | What it is |
 | :--- | :--- |
-| **guitar-tab** | Local web app that turns a song (file or YouTube / Bilibili link) into a guitar chord sheet — chords over time-aligned lyrics, fingering diagrams, capo suggestion. FastAPI + React/TypeScript; chord recognition, vocal separation and lyric alignment all run on-device with MLX. Private repo. |
+| **[guitar-tab](https://github.com/Kejunfang/guitar-tab)** | Local web app that turns a song (file or YouTube / Bilibili link) into a guitar chord sheet — chords over time-aligned lyrics, fingering diagrams, capo suggestion. FastAPI + React/TypeScript; chord recognition, vocal separation and lyric alignment all run on-device with MLX. |
 | **[Event-Management-Website](https://github.com/Kejunfang/Event-Management-Website)** | Event platform for Taylor's University — PHP 8.1 + MongoDB Atlas, 27 JSON endpoints behind session auth, social feed, admin tools. I wrote the backend (top contributor, 25 commits). |
 | **[anime-face](https://github.com/Kejunfang/anime-face)** | Anime character face recognition — ResNet-18 fine-tuned on 14,397 images across 173 characters (59.8% → 89.0% validation accuracy), served through Flask with OpenCV face detection. |
 | **[MAD_GP](https://github.com/Kejunfang/MAD_GP)** | Android wellbeing app for students — Java + Firebase Auth/Firestore/Storage. Community feed, 1:1 chat, counsellor directory, appointment booking, workshop registration. |
