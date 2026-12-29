@@ -2,7 +2,9 @@
 
 # Junyi Zhang
 
-**Computer Science undergrad at Taylor's University** — I build backends and ship things people can actually open.
+**Computer Science undergrad at Taylor's University, Malaysia · from China**
+
+I build backends and ship things people can actually open.
 
 [![Email](https://img.shields.io/badge/Email-hillzhang0426%40icloud.com-lightgrey?logo=maildotru&logoColor=white)](mailto:hillzhang0426@icloud.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-zhangjunyi--dev-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zhangjunyi-dev/)
@@ -14,6 +16,8 @@
 I'm a CS undergrad at Taylor's University (CGPA 3.49, Dean's List). I like the whole path from
 "what should this do" to "here, click this" — PHP APIs over MongoDB, Firebase-backed Android apps,
 models trained in PyTorch and TensorFlow, and small games you can play in a browser tab.
+
+🌏 From China · based in Malaysia · Mandarin & English
 
 **Looking for a software engineering internship: 19 April – 6 August 2027 (16 weeks).**
 
